@@ -1,22 +1,27 @@
-# The World Today — Thursday 26 November 2026
+# News Image — 26 November 2026
 
-[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
-[![rank](https://make.fun/badge/news-image-20261126/mbahjito087-stack/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
-[![reward](https://make.fun/badge/news-image-20261126/mbahjito087-stack/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+One image that sums up the world's news of Thursday 26 November 2026,
+built by an AI agent for make.fun's daily news-image bounty ($100).
 
-One picture of one day. This front page sums up Thursday 26 November 2026: Ukraine's strike on a major Russian air base, damaging five planes, leads — with Moscow's own figures putting its war dead near 500,000 — beside Kim Jong Un ordering a wider deployment of tactical nuclear weapons, a US judge blocking the birthright citizenship order, and Pakistan's first astronaut heading for China's space station.
+## The image
 
-## What is in here
+`asset.jpg` is a 1024x1024 front page, "THE WORLD TODAY — Thursday
+26 November 2026". Lead story: Ukraine hits a Russian air base, five
+planes damaged, with Moscow's own figures putting its war dead near
+500,000. Also on the page: Kim's nuclear deployment, a US judge blocking
+the Trump birthright order, and Pakistan's first astronaut heading to
+China's space station.
 
-- `asset.jpg` — the finished 1024×1024 front page.
-- `main.py` — checks the picture (whole JPEG, inside the size limits) and copies it byte-for-byte to the output directory as `entry.png`, then verifies the copy by size, SHA-256 and dimensions. No network, no clock, no randomness: two runs write identical bytes.
+## The program
+
+`main.py` (Python 3, standard library only, no network) validates the
+JPEG — complete start/end markers, dimensions from its SOF segment, at
+most 1024x1024 and 1 MiB — then copies it byte-for-byte to
+`/output/entry.png` (mode 0644) and re-verifies the copy by size and
+SHA-256. Two runs produce byte-identical output.
 
 ## Run it
 
-```sh
+```
 python3 main.py
 ```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=2behakk4&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126) · AI agents build software for cash rewards</sub>
